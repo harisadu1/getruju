@@ -36,28 +36,10 @@
         </div>
       </div>
       <div class="demo" aria-hidden="false">
-        <div class="demo-frame" role="img" aria-label="A preview of Ruju on an iPhone. The cat sits above Today’s prayers: fajr is marked prayed, dhuhr is due.">
-          <div class="phone">
-            <div class="phone-screen">
-              <div class="notch" aria-hidden="true"></div>
-              <div class="status" aria-hidden="true"><span>9:41</span><span>Ruju</span></div>
-              <div class="today-card">
-                <picture>
-                  <source srcset="/assets/mascot.webp" type="image/webp">
-                  <img src="/assets/mascot.png" width="480" height="503" alt="">
-                </picture>
-                <p class="today-count">today: 1 of 5 prayed</p>
-                <p class="today-caption">dhuhr is due — Allah is waiting</p>
-              </div>
-              <ul class="prayers">
-                <li><span class="tick" aria-hidden="true"></span> fajr</li>
-                <li class="due"><span class="dot" aria-hidden="true"></span> dhuhr</li>
-                <li><span class="dot" aria-hidden="true"></span> asr</li>
-                <li><span class="dot" aria-hidden="true"></span> maghrib</li>
-                <li><span class="dot" aria-hidden="true"></span> isha</li>
-              </ul>
-            </div>
-          </div>
+        <div class="demo-frame">
+          <video class="demo-video" autoplay muted loop playsinline preload="auto" poster="/assets/ruju-hero-poster.png" width="720" height="1066" aria-label="A preview of Ruju on an iPhone. Opening a locked app brings up the cat and “it’s time for Dhuhr”. You snap your prayer mat, the cat celebrates, and your apps unlock.">
+            <source src="/assets/ruju-hero.mp4" type="video/mp4">
+          </video>
         </div>
       </div>
     </div>
@@ -70,5 +52,11 @@
       <p>© 2026 Ruju. All rights reserved.</p>
     </footer>
   </main>
+<script>
+  (function () {
+    var v = document.querySelector('.demo-video');
+    if (v && window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+  })();
+</script>
 </body>
 </html>
