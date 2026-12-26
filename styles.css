@@ -540,8 +540,31 @@ body.landing main { padding: 0; }
 }
 
 @media (max-width: 639px) {
+  /* body.landing main { padding: 0 } outranks .stage, so set mobile padding here */
+  body.landing .stage {
+    padding: max(2rem, env(safe-area-inset-top)) 1.5rem 6rem;
+    justify-content: flex-start;
+  }
+  .stage-inner {
+    flex: 1;
+    justify-content: space-evenly;
+  }
+  .copy { text-align: center; }
   .cta-row { justify-content: center; }
-  .copy { text-align: left; }
+  /* keep the headline's three designed lines inside the side padding */
+  .landing h1 { font-size: clamp(2rem, 10.6vw, 2.75rem); }
+  .sub { margin-bottom: 1.75rem; }
+  .demo {
+    width: auto;
+    height: min(24rem, 43svh);
+    max-width: 100%;
+    margin-top: 0;
+  }
+  .demo-frame {
+    height: 100%;
+    width: auto;
+    aspect-ratio: 720 / 1066;
+  }
 }
 
 .demo-video {
