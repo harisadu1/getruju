@@ -46,45 +46,58 @@
   </header>
   <main class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 6 December 2026</p>
+    <p class="meta">Last updated: 29 December 2026</p>
     <p class="lead">This policy explains how the iOS app <strong>Ruju: Prayer Reminder &amp; Focus</strong> (“Ruju”, “we”, “us”) and this website handle your information. We wrote it to match how they actually work today.</p>
     <p>This website uses PostHog analytics, which may be processed in the United States, and the Meta Pixel to measure and improve our ads. If you have questions, use the contact address on our <a href="/support/">support page</a>.</p>
 
     <h2>A short summary</h2>
     <ul>
-      <li>Ruju does not have user accounts. You do not create a login or give us an email address to use the app.</li>
-      <li>Your prayer times, location, prayer log, streak, Screen Time lock settings, and cycle mode stay on your iPhone.</li>
+      <li>You do not need to sign up, log in, or give us an email address to use Ruju. If you join the optional community, we create an anonymous identifier for you.</li>
+      <li>Your prayer log, streak and lock settings are stored on your iPhone, and some prayer and streak information is also sent to PostHog for analytics and to OneSignal for reminders. Your location is shared only in the cases described under “Location” below.</li>
       <li>The camera, if you allow it, is used only to check on your iPhone that you are on a prayer mat. The image is never saved or sent.</li>
       <li>Apple does not tell us which apps you choose to lock, and we cannot see what you do in those apps.</li>
       <li>If you subscribe, Apple processes the payment. We use RevenueCat and Superwall to check your subscription and show the paywall.</li>
       <li>We do not sell your personal information, and we do not use your prayer data, location, or Screen Time choices for advertising.</li>
-      <li>The app uses PostHog for product analytics and session replay, Sentry for crash and performance reports, and Apple Search Ads attribution. It also uses the Meta (Facebook) SDK to measure and improve our ads. Your advertising identifier is shared with Meta only if you allow tracking in Apple’s prompt.</li>
+      <li>The app uses PostHog for product analytics and session replay, Sentry for crash and performance reports, OneSignal for push notifications, and Apple Search Ads attribution. The app does not track you for advertising.</li>
       <li>This website uses PostHog analytics and the Meta Pixel.</li>
     </ul>
 
     <h2>Who we are</h2>
     <p>Ruju is a prayer-reminder and focus app for iPhone. It can lock apps you choose at salah time until you complete the in-app pray flow. We operate the app under the name Ruju. For privacy questions or requests, use the contact address on our <a href="/support/">support page</a>.</p>
 
-    <h2>You do not have an account</h2>
-    <p>There is no sign-up, email login, or Sign in with Apple. Your prayer life is stored on your device, not in a Ruju account on our servers. Because there is no account, there is also no in-app “delete account” control. Deleting the app from your iPhone removes the information stored on that device.</p>
+    <h2>No sign-up or login</h2>
+    <p>There is no sign-up, email login, or Sign in with Apple. Your prayer life is stored on your device. If you join the community or redeem a friend’s invite code, we create an anonymous identifier on our community servers, without an email address or password. You can delete it in the app, as described under “Community” below. Deleting the app from your iPhone removes the information stored on that device, but not information already sent to our community servers.</p>
 
     <h2>Information stored on your device</h2>
     <p>Ruju stores the following in an on-device app group so the app, its widgets, and its Screen Time extensions can work, including when the app is closed:</p>
     <ul>
       <li>Prayer settings: which prayers lock your apps, calculation method, madhab or Asr school, lock timing, notification preferences, travel mode, whether combined prayers are turned on, and similar choices.</li>
-      <li>Location used for prayer times: approximate coordinates, a city or area name, country, and time zone. See “Location” below.</li>
+      <li>Location used for prayer times: coordinates, a city or area name, country, and time zone. See “Location” below.</li>
       <li>Your prayer log, streak, qada (made-up prayers), and cat progress, plus the name you give yourself and your cat.</li>
       <li>Screen Time tokens for the apps, categories, or websites you picked to lock. These are opaque tokens from Apple, not a list of app names we can read.</li>
-      <li>Onboarding answers you choose, such as gender, an age range, goals, how many times you currently pray, what gets in the way, and where you heard about Ruju. These are stored on your device and may also be sent to PostHog for product analytics. Cycle mode or other health data is never sent.</li>
+      <li>Onboarding answers you choose, such as gender, an age range, goals, how many times you currently pray, what gets in the way, and where you heard about Ruju. These are stored on your device and may also be sent to PostHog for product analytics. Your cycle mode information is never sent.</li>
       <li>Cycle mode (for sisters): if you turn this on, the app stores on the device the dates when salah is not required, so locks and reminders can pause and your streak is protected. This information never leaves your iPhone. It is not sent to us, to analytics, or to any third party.</li>
     </ul>
-    <p>Prayer times and the qibla direction are calculated on your device using the Adhan library and your saved location. They are not fetched from a Ruju server.</p>
+    <p>Prayer times are calculated on your iPhone, as is the qibla direction, using the Adhan library and your saved location. In Malaysia and Kazakhstan, Ruju sends your coordinates to the official timetable services (JAKIM via api.waktusolat.app, and api.muftyat.kz) to get the official times.</p>
 
     <h2>Location</h2>
     <p>If you allow it, Ruju requests location access while you are using the app (not always in the background). It asks for about kilometre-level accuracy, which is enough for prayer-time calculation.</p>
-    <p>Your coordinates are stored on the device and used there to calculate prayer times and the qibla. When you set or update your location, the app may also ask Apple’s geocoding service to turn those coordinates into a city or area name, country, and time zone. We do not send your location to our own servers, and we do not share it with RevenueCat, Superwall, or anyone else.</p>
+    <p>Your coordinates are stored on the device and used there to calculate prayer times and the qibla. In Malaysia and Kazakhstan, Ruju sends your coordinates to the official timetable services (JAKIM via api.waktusolat.app, and api.muftyat.kz) to get the official times. When you set or update your location, the app may also send your coordinates to Apple’s geocoding service to turn them into a city or area name, country, and time zone. If you type a city instead, that city name is sent to the same Apple service. If you join the community, your city and country are shared with our community servers (Supabase) for the live city count and the country ranking, together with the prayers you log. The app does not send your coordinates to our community servers.</p>
     <p>You can refuse location permission. Without it, the app cannot calculate accurate local prayer times or qibla until a location is set. You can also type a city instead. The compass on the qibla screen uses the iPhone’s heading on the device only.</p>
     <p>Location may also be used on your device to notice when you are travelling. If the app thinks you are travelling, it asks you before changing your prayers.</p>
+
+    <h2>Community</h2>
+    <p>The community is optional. Only if you join does Ruju start sending the following information to our community servers, which are hosted by <a href="https://supabase.com/privacy">Supabase</a>:</p>
+    <ul>
+      <li><strong>Prayers and location:</strong> the prayers you log, including the date, which salah it was, and whether it was on time, plus your city and country. These are used for the live city count, the country ranking, circles, and challenges. Qada (made-up prayers) and prayers on cycle mode days are not sent.</li>
+      <li><strong>Display name:</strong> the name you entered in Ruju is sent when you join. Other members of your circles see it when you join a circle and on posts you share with that circle. Up to four letters of it may also appear in your invite code, which anyone you share the code with can see.</li>
+      <li><strong>Circles:</strong> the names and types of circles you create or join, your membership, the posts you share, reminders, and challenges. Circle members see totals for the whole circle, not which prayers you did or did not log.</li>
+      <li><strong>Dua Wall:</strong> your dua requests are shown anonymously to other users, without your display name. We store each request, its topic, and your anonymous community identifier so we can moderate it. Before a request is published, its text and topic may be sent to Jev, a third-party classification service from TypeSafe AI, to check for unsuitable content. Requests may also be reviewed by a person. Please do not include details in your text that could identify you or anyone else.</li>
+      <li><strong>Interactions and moderation:</strong> your responses to dua requests, and the posts you report or authors you block.</li>
+      <li><strong>Invites:</strong> your invite code and a record of which code a friend redeemed, so we can give invite rewards.</li>
+    </ul>
+    <p>You can also redeem a friend’s invite code without joining the community. This creates an anonymous identifier and stores the redemption.</p>
+    <p>You can choose “leave the community” in Ruju’s Settings at any time. Leaving stops sending your prayers, city and country, posts, and other community activity to our community servers. It does not delete what was already sent, and it does not stop the analytics and notifications described below. To delete your community data, choose “delete my community data” in Settings. This removes your anonymous community account, display name, stored prayer records, circle memberships, circles you created that have no other members, posts, dua requests, and invite code. If you created a circle that still has other members, that circle continues without you.</p>
 
     <h2>Camera</h2>
     <p>If you allow it, Ruju uses the camera only for an on-device check that you are on a prayer mat. The image is analysed on your iPhone. It is never saved, uploaded, or shared with us or anyone else.</p>
@@ -95,14 +108,14 @@
     <p>Apple keeps your app choices private. Ruju cannot see which apps you pick or what you do in them. Nothing about your app usage is sent off your iPhone. The lock tokens stay on the device and are used only to apply or lift the shield at salah time.</p>
 
     <h2>Notifications, widgets, and the lock screen</h2>
-    <p>If you allow notifications, Ruju schedules them on your device. These can include adhan reminders, optional suhoor and iftar reminders in Ramadan, an optional Jumuʿah reminder, a weekly recap, and cycle-mode or “tap to pray” notices. They are local notifications, not messages we send from a server.</p>
+    <p>If you allow notifications, Ruju schedules reminders on your device. These can include adhan reminders, optional suhoor and iftar reminders in Ramadan, an optional Jumuʿah reminder, a weekly recap, and cycle-mode or “tap to pray” notices. These are local notifications. Ruju also uses OneSignal for push notifications, as described below.</p>
     <p>Optional widgets and the live countdown on the lock screen (and Dynamic Island, if you turn it on) also use the prayer times already stored on your device.</p>
 
     <h2>Subscriptions and the services that are in use</h2>
     <p>If you start a trial or buy a subscription, the purchase is made through Apple In-App Purchase and billed to your Apple ID. Apple’s terms and privacy policy apply to that payment.</p>
     <p>To know whether you have access to Ruju’s paid features, and to show the paywall, the app uses two services that start when the app launches:</p>
     <ul>
-      <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a> — processes subscription status with Apple. This typically includes an anonymous app user identifier, purchase and entitlement information, and limited device information (for example, device type and iOS version). See RevenueCat’s privacy policy.</li>
+      <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a> — processes subscription status with Apple. This typically includes an anonymous app user identifier, your trials, purchases and restores, entitlement information, and limited device information (for example, device type, iOS version, and device identifiers). See RevenueCat’s privacy policy.</li>
       <li><a href="https://superwall.com/legal/privacy-policy">Superwall</a> — presents the paywall and related subscription screens. This typically includes an anonymous identifier, device information, and paywall interactions or purchase events. See Superwall’s privacy policy.</li>
     </ul>
     <p>We do not receive your full Apple ID password, and we do not see your full payment card details. Apple handles the charge. These providers may process data outside the United Kingdom, including in the United States, under their own terms. We require that they protect this information in line with this policy and Apple’s guidelines.</p>
@@ -110,19 +123,14 @@
     <h2>Analytics, crash reports, and advertising</h2>
     <p>In addition to RevenueCat and Superwall, the app and this website use the following services. They may process data outside the United Kingdom, including in the United States, under their own terms.</p>
     <ul>
-      <li><a href="https://posthog.com/privacy">PostHog</a> — product analytics and session replay in the app, and analytics on this website. Session replay in the app masks text you type. Onboarding answers, including gender and age band, may be sent to PostHog. Your cycle mode and other health data are never sent. PostHog may process this information in the United States. See PostHog’s privacy policy.</li>
-      <li><a href="https://sentry.io/privacy/">Sentry</a> — crash and performance diagnostics, so we can find and fix bugs. See Sentry’s privacy policy.</li>
-      <li><a href="https://www.facebook.com/privacy/policy/">Meta (Facebook)</a> — app events such as an install, finishing onboarding (sometimes called registration), starting a trial, and a subscription, including their value, so we can measure and improve our ads. Only if you allow tracking in Apple’s prompt do we also share your advertising identifier with Meta for that purpose. This website also uses the Meta Pixel for the same reason. See Meta’s privacy policy.</li>
-      <li>Apple Search Ads attribution — used to understand whether you installed Ruju after seeing one of our Apple Search Ads. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
+      <li><a href="https://posthog.com/privacy">PostHog</a> — product analytics and session replay in the app, and analytics on this website. The app sends usage events and screen views, prayer events (such as which salah you logged and whether it was on time, late, missed, or made up), your streak when you share a card, and the topic and moderation outcome of dua requests. These are linked to the same anonymous identifier used by RevenueCat. Session replay is turned on in the app and masks text inputs and images; other text displayed on the screen may still be recorded. Onboarding answers, including gender and age band, may be sent to PostHog. Your cycle mode information is never sent. PostHog may process this information in the United States. See PostHog’s privacy policy.</li>
+      <li><a href="https://onesignal.com/privacy_policy">OneSignal</a> — push notifications. It receives a push notification token, your streak, cat level, the time you last prayed, and your subscription status, to send reminders and other notifications. If you join the community, it is also linked to your anonymous community identifier so it can send circle reminders and tell you when people have made dua for you.</li>
+      <li><a href="https://sentry.io/privacy/">Sentry</a> — crash reports, performance diagnostics, and reports when the app stops responding, so we can find and fix bugs. See Sentry’s privacy policy.</li>
+      <li><a href="https://www.facebook.com/privacy/policy/">Meta (Facebook)</a> — this website uses the Meta Pixel to measure and improve our ads. The Ruju app does not include the Meta SDK, does not ask for tracking permission, and does not share an advertising identifier. See Meta’s privacy policy.</li>
+      <li>Apple Search Ads attribution — used to understand whether you installed Ruju after seeing one of our Apple Search Ads. The app sends an Apple attribution token to RevenueCat for this. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
     </ul>
-    <p>You can decline or change tracking in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. You can opt out of analytics, or ask us to delete information we hold, by emailing the address on our <a href="/support/">support page</a>.</p>
+    <p>The app does not track you across other companies’ apps and websites. You can opt out of analytics, or ask us to delete information we hold, by emailing the address on our <a href="/support/">support page</a>.</p>
 
-    <h2>Services that are not currently used</h2>
-    <p>The app’s code includes some other third-party libraries, but their keys are empty, so they do not initialise and they do not collect data:</p>
-    <ul>
-      <li>OneSignal — server-side push notifications (not started). Reminders today are scheduled locally, as described above.</li>
-      <li>Supabase and community features — optional circles, dua wall, and referrals. In the released app these stay hidden while the keys are empty. If they are ever turned on, only then would community activity leave the device, and we would update this policy first.</li>
-    </ul>
     <p>The app may occasionally check Apple’s public App Store listing (using only the app’s bundle identifier) to see whether a newer version is available. That check does not send your prayer data or location.</p>
 
     <h2>If you contact us</h2>
@@ -131,22 +139,23 @@
     <h2>How long information is kept</h2>
     <ul>
       <li>On your iPhone: until you delete the app, or until you change or clear that information in the app (for example, by updating your location or turning cycle mode off).</li>
+      <li>Community: until you delete your community data in Settings, even if you leave the community or delete the app.</li>
       <li>Purchases: Apple, RevenueCat, and Superwall keep subscription records as needed to provide the subscription, prevent abuse, and meet legal and accounting requirements. Their policies explain this in more detail.</li>
-      <li>Analytics, crash reports, and advertising measurement: PostHog, Sentry, Meta, and Apple keep this information under their own policies, as needed to provide those services.</li>
+      <li>Analytics, notifications, crash reports, and advertising measurement: PostHog, OneSignal, Sentry, Meta, and Apple keep this information under their own policies, as needed to provide those services.</li>
       <li>Support emails: as described above.</li>
     </ul>
 
     <h2>Your rights</h2>
-    <p>If you are in the United Kingdom or the European Economic Area, you may have rights to access, correct, delete, or restrict the use of personal data we hold, and to object or complain. Because most of your Ruju data never leaves your iPhone, the practical way to delete that on-device data is to delete the app.</p>
+    <p>If you are in the United Kingdom or the European Economic Area, you may have rights to access, correct, delete, or restrict the use of personal data we hold, and to object or complain. The practical way to delete the data stored on your iPhone is to delete the app. Community data can be deleted separately in Ruju’s Settings.</p>
     <p>For information held by us in a support email, or that we can reasonably obtain from our providers about your purchase, analytics, crash reports, or advertising measurement, contact us through the <a href="/support/">support page</a>. You can also complain to the UK Information Commissioner’s Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
-    <p>If you are in California or another place with a similar law, we do not sell your personal information. If you allow tracking, we may share your advertising identifier and related app events with Meta so we can measure and improve our ads, as described above. You can also contact us to ask what information we hold from a support message, a purchase, or analytics, or to ask us to delete it.</p>
-    <p>You can withdraw location, camera, notification, or Screen Time permission in iOS Settings. You can decline or change tracking in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. You can opt out of analytics, or ask us to delete information we hold, by emailing the address on our <a href="/support/">support page</a>. You can cancel a subscription in iOS Settings, as explained in our <a href="/terms/">Terms of Use</a>.</p>
+    <p>If you are in California or another place with a similar law, we do not sell your personal information. You can also contact us to ask what information we hold from a support message, your community activity, a purchase, or analytics, or to ask us to delete it.</p>
+    <p>You can withdraw location, camera, notification, or Screen Time permission in iOS Settings. You can opt out of analytics, or ask us to delete information we hold, by emailing the address on our <a href="/support/">support page</a>. You can cancel a subscription in iOS Settings, as explained in our <a href="/terms/">Terms of Use</a>.</p>
 
     <h2>Children</h2>
     <p>Ruju is not directed at children under 13, and it is not in Apple’s Kids category. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, contact us and we will delete it.</p>
 
     <h2>Changes to this policy</h2>
-    <p>We will update this page if our practices change — for example, if we turn on push campaigns or community features. The “last updated” date at the top will change when we do. Continued use of the app or this website after an update means you should read the new policy.</p>
+    <p>We will update this page if our practices change — for example, if we add a new service that collects your information. The “last updated” date at the top will change when we do. Continued use of the app or this website after an update means you should read the new policy.</p>
 
     <h2>Contact</h2>
     <p>Use the contact address on our <a href="/support/">support page</a>.</p>
